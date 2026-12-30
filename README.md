@@ -6,7 +6,7 @@
 
 ```bash
 gh   $ github.com/tmsay1
-usr  $ hryn
+usr  $ sukai-dev
 dev  $ full-stack
 web  $ oryn.lol
 ```
